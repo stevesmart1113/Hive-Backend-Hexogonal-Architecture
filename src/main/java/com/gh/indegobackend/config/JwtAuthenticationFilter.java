@@ -30,7 +30,13 @@ public class JwtAuthenticationFilter implements WebFilter {
         }
 
         String jwt = authHeader.substring(7);
-        String username = jwtService.extractUsername(jwt);
+        String username;
+        try {
+            username = jwtService.extractUsername(jwt);
+        } catch (Exception e) {
+            // Invalid token (e.g., signature mismatch, expired, malformed)
+            return chain.filter(exchange);
+        }
 
         if (username == null) {
             return chain.filter(exchange);

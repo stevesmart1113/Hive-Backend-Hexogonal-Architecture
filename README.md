@@ -99,8 +99,12 @@ The application will start on `http://localhost:8080`
 Key configuration properties in `application.properties`:
 
 - **Database**: `spring.r2dbc.url`, `spring.r2dbc.username`, `spring.r2dbc.password`
-- **JWT**: `jwt.secret`, `jwt.expiration` (in milliseconds)
+- **JWT**:
+  - `jwt.secret`: Hex-encoded 256-bit (64-character) secret key for HS256 signing
+  - `jwt.expiration`: Token expiration time in milliseconds (default: 86400000 = 1 day)
 - **Logging**: `logging.level.com.gh.indegobackend`
+
+**Note**: The JWT secret must be a valid hex string representing at least 256 bits. Changing the secret will invalidate all existing tokens.
 
 ## Architecture
 
