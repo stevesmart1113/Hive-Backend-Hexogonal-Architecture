@@ -1,0 +1,178 @@
+2026-02-10 05:54:16 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 1876 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 05:54:16 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 05:54:16 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 05:54:16 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 05:54:17 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 05:54:17 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 98 ms. Found 1 R2DBC repository interface.
+2026-02-10 05:54:17 WARN  o.s.b.w.s.r.c.AnnotationConfigReactiveWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userController' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/inbound/UserController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userService' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userPersistenceAdapter' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserPersistenceAdapter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'userPersistenceAdapter': Requested bean is currently in creation: Is there an unresolvable circular reference or an asynchronous initialization dependency?
+2026-02-10 05:54:17 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-10 05:54:17 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   userController defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/inbound/UserController.class]
+      ↓
+   userService defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserService.class]
+┌─────┐
+|  userPersistenceAdapter defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserPersistenceAdapter.class]
+└─────┘
+
+
+Action:
+
+Despite circular references being allowed, the dependency cycle between beans could not be broken. Update your application to remove the dependency cycle.
+
+2026-02-10 05:56:12 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 2198 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 05:56:12 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 05:56:12 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 05:56:12 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 05:56:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 05:56:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 92 ms. Found 1 R2DBC repository interface.
+2026-02-10 05:56:13 WARN  o.s.b.w.s.r.c.AnnotationConfigReactiveWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userController' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/inbound/UserController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userService' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userPersistenceAdapter' defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserPersistenceAdapter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'userPersistenceAdapter': Requested bean is currently in creation: Is there an unresolvable circular reference or an asynchronous initialization dependency?
+2026-02-10 05:56:13 INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-10 05:56:13 ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   userController defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/inbound/UserController.class]
+      ↓
+   userService defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserService.class]
+┌─────┐
+|  userPersistenceAdapter defined in file [/Users/bezomoney/Downloads/indego-backend/build/classes/java/main/com/gh/indegobackend/adapter/outbound/persistence/user/UserPersistenceAdapter.class]
+└─────┘
+
+
+Action:
+
+Despite circular references being allowed, the dependency cycle between beans could not be broken. Update your application to remove the dependency cycle.
+
+2026-02-10 05:57:14 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 2331 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 05:57:14 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 05:57:14 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 05:57:14 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 05:57:15 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 05:57:15 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 75 ms. Found 1 R2DBC repository interface.
+2026-02-10 05:57:15 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 05:57:15 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.137 seconds (process running for 1.459)
+2026-02-10 05:57:25 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 1
+2026-02-10 05:57:35 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 2
+2026-02-10 05:57:37 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 2
+2026-02-10 05:57:41 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 4
+2026-02-10 05:57:47 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 5
+2026-02-10 05:57:53 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 6
+2026-02-10 05:58:50 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 05:58:50 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:19:34 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 24400 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:19:34 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:19:34 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:19:34 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:19:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:19:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 105 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:19:35 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:19:35 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.267 seconds (process running for 1.72)
+2026-02-10 20:19:55 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 6
+2026-02-10 20:20:53 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:20:53 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:20:57 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 24600 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:20:57 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:20:57 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:20:57 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:20:57 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:20:57 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 82 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:20:58 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:20:58 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.211 seconds (process running for 1.618)
+2026-02-10 20:21:07 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:21:13 DEBUG c.g.i.a.o.p.user.UserService - Getting all users
+2026-02-10 20:21:33 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:21:34 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:21:37 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 6
+2026-02-10 20:21:41 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 4
+2026-02-10 20:22:30 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:22:30 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:22:34 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 24828 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:22:34 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:22:34 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:22:34 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:22:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:22:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 92 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:22:35 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:22:35 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.229 seconds (process running for 1.669)
+2026-02-10 20:22:39 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 4
+2026-02-10 20:22:41 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:22:44 DEBUG c.g.i.a.o.p.user.UserService - Find user by id : 4
+2026-02-10 20:39:51 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:39:51 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:39:59 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 25465 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:39:59 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:39:59 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:39:59 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:39:59 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:40:00 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 91 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:40:00 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:40:00 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.234 seconds (process running for 1.654)
+2026-02-10 20:40:10 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:40:17 DEBUG c.g.i.a.o.p.user.UserService - Getting all users
+2026-02-10 20:42:31 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:42:31 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:43:41 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 25960 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:43:41 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:43:41 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:43:41 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:43:42 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:43:42 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 92 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:43:42 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:43:42 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.262 seconds (process running for 1.706)
+2026-02-10 20:43:46 DEBUG c.g.i.a.o.p.user.UserService - Getting all users
+2026-02-10 20:43:50 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:43:55 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:45:16 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:45:16 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:45:19 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 26187 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:45:19 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:45:19 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:45:19 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:45:19 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:45:19 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 76 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:45:20 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:45:20 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.073 seconds (process running for 1.445)
+2026-02-10 20:45:28 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:45:48 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:45:48 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:45:51 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 26282 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:45:51 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:45:51 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:45:51 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:45:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:45:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:45:51 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:45:51 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 1.067 seconds (process running for 1.393)
+2026-02-10 20:45:55 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:46:32 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:46:32 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
+2026-02-10 20:46:35 INFO  c.g.i.IndegoBackendApplication - Starting IndegoBackendApplication using Java 17.0.7 with PID 26403 (/Users/bezomoney/Downloads/indego-backend/build/classes/java/main started by bezomoney in /Users/bezomoney/Downloads/indego-backend)
+2026-02-10 20:46:35 DEBUG c.g.i.IndegoBackendApplication - Running with Spring Boot v4.0.2, Spring v7.0.3
+2026-02-10 20:46:35 INFO  c.g.i.IndegoBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 20:46:35 INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-10 20:46:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-10 20:46:35 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 63 ms. Found 1 R2DBC repository interface.
+2026-02-10 20:46:36 INFO  o.s.b.reactor.netty.NettyWebServer - Netty started on port 8080 (http)
+2026-02-10 20:46:36 INFO  c.g.i.IndegoBackendApplication - Started IndegoBackendApplication in 0.999 seconds (process running for 1.313)
+2026-02-10 20:46:49 DEBUG c.g.i.a.o.p.user.UserService - Deleting user by id
+2026-02-10 20:47:23 INFO  o.s.b.reactor.netty.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10 20:47:23 INFO  o.s.b.reactor.netty.GracefulShutdown - Graceful shutdown complete
